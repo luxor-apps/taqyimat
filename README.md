@@ -6,8 +6,7 @@
 
 https://github.com/luxor-apps/taqyimat/releases/latest/download/taqyimat.apk
 
-- آخر نسخة: ٣٫٩٫١
-- يشتغل على أندرويد ٦ وأحدث، ٣٢-بت و٦٤-بت
+- آخر نسخة: ٣٫٩
 
 ## عن المستودع
 
