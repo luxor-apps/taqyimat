@@ -4,12 +4,10 @@
 
 ## التحميل
 
-**آخر نسخة (٣٫٩):**
+https://github.com/luxor-apps/taqyimat/releases/latest/download/taqyimat.apk
 
-https://github.com/mo10600601-deep/taqyimat/releases/latest/download/taqyimat.apk
-
-- الحجم: 11,165,465 بايت
-- MD5: `0e34dd3b774c35878d28fed37d14a30f`
+- آخر نسخة: ٣٫٩٫١
+- يشتغل على أندرويد ٦ وأحدث، ٣٢-بت و٦٤-بت
 
 ## عن المستودع
 
